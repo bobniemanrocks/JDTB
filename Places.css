@@ -1,5 +1,5 @@
 .u-section-1 .u-sheet-1 {
-  min-height: 1031px;
+  min-height: 1085px;
   margin-bottom: 0;
 }
 
@@ -83,7 +83,13 @@
 .u-section-1 .u-image-12 {
   width: 203px;
   height: 145px;
-  margin: -154px 150px 60px auto;
+  margin: -154px 150px 0 auto;
+}
+
+.u-section-1 .u-image-13 {
+  width: 291px;
+  height: 118px;
+  margin: 77px auto 60px 165px;
 }
 
 @media (max-width: 1199px) {
@@ -129,7 +135,7 @@
 
 @media (max-width: 991px) {
   .u-section-1 .u-sheet-1 {
-    min-height: 1273px;
+    min-height: 1348px;
   }
 
   .u-section-1 .u-text-2 {
@@ -196,13 +202,19 @@
   .u-section-1 .u-image-11 {
     width: 218px;
     height: 132px;
-    margin-top: 57px;
-    margin-left: 119px;
+    margin-top: 104px;
+    margin-left: 114px;
   }
 
   .u-section-1 .u-image-12 {
-    margin-top: -284px;
+    margin-top: -331px;
     margin-right: 64px;
+  }
+
+  .u-section-1 .u-image-13 {
+    margin-top: 68px;
+    margin-right: 38px;
+    margin-left: auto;
   }
 }
 
@@ -239,7 +251,7 @@
 
 @media (max-width: 575px) {
   .u-section-1 .u-sheet-1 {
-    min-height: 1793px;
+    min-height: 1929px;
   }
 
   .u-section-1 .u-text-2 {
@@ -312,5 +324,11 @@
   .u-section-1 .u-image-12 {
     margin-top: -307px;
     margin-right: auto;
+  }
+
+  .u-section-1 .u-image-13 {
+    margin-top: 188px;
+    margin-right: auto;
+    margin-bottom: 31px;
   }
 }
